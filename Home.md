@@ -8,7 +8,7 @@ Deze sprint ga ik verder met een POST sturen naar de API.
 **User Story**
 Als stichting of bewoner van Amsterdam West wil ik een initiatief kunnen plaatsen op de website.
 
-In mijn [Werklog](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Werklog) zie mijn dagboek van wat ik heb gedaan. Het werk vind je dan weer terug op de aparte pagina's.
+In mijn [Werklog](https://github.com/Ryank2004/user-experience-enhanced-website/wiki/Werklog) zie mijn dagboek van wat ik heb gedaan. Het werk vind je dan weer terug op de aparte pagina's.
 
 # 🧭 Navigation
 
