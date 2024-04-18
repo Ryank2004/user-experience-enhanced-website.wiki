@@ -3,6 +3,8 @@
 Welkom op de repository van mijn opdracht voor De Hallen.
 Deze sprint ga ik verder met een POST sturen naar de API. 
 
+**User Story**: Als stichting of bewoner van Amsterdam West wil ik een initiatief kunnen liken.
+
 <img width="600" alt="Screenshot 2024-04-17 at 12 22 44" src="https://github.com/Ryank2004/user-experience-enhanced-website/assets/25478764/95607cf2-65f6-4f6c-8836-54dcf0071e98">
 
 **User Story**
