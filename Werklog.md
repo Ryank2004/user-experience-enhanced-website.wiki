@@ -10,3 +10,7 @@ We hebben gezamenlijk een schets gemaakt, zie hier: [Ontwerpen](https://github.c
 
 Ik ben aan de slag gegaan met het opzetten van mijn documenten. Eerst heb ik alle files aangemaakt, node geïnstalleerd en daarna het ik de server routes overgenomen uit mijn vorige project.
 De volgende stap is mijn HTML refactoren. Zie bij bouwen wat ik heb gedaan: [Bouwen](https://github.com/Ryank2004/user-experience-enhanced-website/wiki/Bouwen)
+
+## 22/04/2024
+
+Het is me vandaag eindelijk gelukt om de like te posten naar de database. Met behulp van Dorien en Justus kwam ik er eindelijk uit. Nu moet ik nog alles uitleggen in mijn wiki, zodat ik dit proces onthou en opnieuw kan gebruiken.
