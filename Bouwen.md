@@ -53,3 +53,27 @@ Nu heb ik het zo gerefactored:
 ```
 
 Ik heb met CSS het hamburger menu nog steeds laten werken. Veel cleaner zo!
+
+## Scroll animatie fixen
+
+Ik heb momenteel op de initiatieven pagina een Scroll functie op elke kaart gezet door middel van een class op de kaart in de ForEach loop. Dat ziet er zo uit:
+```HTML
+<% initiatieven.forEach(function(initiatief){ %>
+                <li class="initiatief-kaart reveal">
+```
+Het probleem dat ik nu heb is dat de eerste kaart onzichtbaar is bij de zero state, terwijl deze technisch gezien wel in het scherm staat dus dan zou de functie ook moet worden uitgevoerd. Ik ga nu met een "if" ervoor zorgen dat de eerste loop de class niet krijgt. Dit heb ik als volgt gedaan:
+
+```html
+<% initiatieven.forEach(function(initiatief, index){ %>
+                <li class="initiatief-kaart <%= index === 0 ? '' : 'reveal' %>">
+```
+"<%= index === 0 ? '' : 'reveal' %>" is een JavaScript ternaire operator. Deze controleert of de index gelijk is aan 0. Als dat zo is, wordt er geen class toegevoegd (''). Is de index niet 0, dan wordt de special-class toegevoegd.
+
+**Waarom index en geen initiatieven?**
+
+Als je Initiatieven === 0 gebruikt, vergelijk je eigenlijk de inhoud van het item met 0, niet de positie in de array. Dit betekent dat je zou controleren of de waarde van het item zelf gelijk is aan 0, wat niet nuttig is als je wilt controleren of een item het eerste is in een lijst. Dit zou alleen nuttig zijn als je specifiek items wilt filteren die gelijk zijn aan 0.
+
+Hier is een kort voorbeeld om dit te illustreren:
+Stel dat je een lijst hebt met nummers [3, 5, 0, 8]. Als je initiatieven === 0 zou gebruiken, dan zou het derde item in de lijst (wat 0 is) geen class krijgen, en dat is niet wat je wilt.
+
+De juiste aanpak is daarom het gebruik van de index om te controleren of het de eerste iteratie van de loop is
