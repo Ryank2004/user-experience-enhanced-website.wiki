@@ -14,3 +14,7 @@ De volgende stap is mijn HTML refactoren. Zie bij bouwen wat ik heb gedaan: [Bou
 ## 22/04/2024
 
 Het is me vandaag eindelijk gelukt om de like te posten naar de database. Met behulp van Dorien en Justus kwam ik er eindelijk uit. Nu moet ik nog alles uitleggen in mijn wiki, zodat ik dit proces onthou en opnieuw kan gebruiken.
+
+## 24/04/2024
+
+Vandaag heb de header navigatie feedback van client side naar server side gebouwd. Ook heb ik een scroll down animatie toegevoegd op mobiel, waarbij de functie niet is toegepast op het eerste loop item. Zie bij [Bouwen](https://github.com/Ryank2004/user-experience-enhanced-website/wiki/Bouwen) hoe ik beide heb gedaan
