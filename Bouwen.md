@@ -117,3 +117,7 @@ app.get('/aanmelden', function (request, response){
 ```
 
 Ik geef nu mee bij het renderen van een pagina welke pagina actief is. Nu moet ik nog een stukje schrijven in de navigatie waar hij de class selecteert.
+
+## Like button
+
+Op basis van de ontwerpen die we gezamenlijk hebben gemaakt in het begin van sprint 10.
